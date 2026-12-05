@@ -13,7 +13,7 @@ Hi, I'm Cristi!
 ⚡ Current Achievement: Built my first real-time Weather App right after learning JS fundamentals!
 
 * 🌍  I'm based in Braila, Romania
-* 🧠  I'm currently learning Java Script, HTML, CSS
+* 🧠  I'm currently learning JavaScript, HTML, CSS
 * 💬  Ask me about Big tech fan and gamer💻
 
 <p align="left">
